@@ -63,6 +63,6 @@
     "nanoid": "^6.0.2"
   },
   "resolutions": {
-    "minimatch": "^11.0.8"
+    "minimatch": "^10.2.5"
   }
 }
